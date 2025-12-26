@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>我的个人主页 - 给我留言</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="banner">
+    <h1>我的个人主页</h1>
+    <div class="subtitle">给我留言</div>
+  </div>
+
+  <nav class="nav">
+    <ul>
+      <li><a href="index.html">首页</a></li>
+      <li><a href="1.html">关于我</a></li>
+      <li><a href="2.html">景色欣赏</a></li>
+      <li><a href="3.html">美食分享</a></li>
+      <li><a href="4.html">爱好</a></li>
+      <li><a href="5.html" class="active">给我留言</a></li>
+    </ul>
+  </nav>
+
+  <main class="acontent">
+    <section class="card">
+      <h2>给我留言</h2>
+      <form class="message">
+        <div class="group">
+          <label for="name">你的名字:</label>
+          <input type="text" name="name" required placeholder="请输入你的名字">
+        </div>
+        <div class="group">
+          <label for="email">你的邮箱:</label>
+          <input type="email" name="email" required placeholder="请输入你的邮箱（选填）">
+        </div>
+        <div class="group">
+          <label for="message">留言内容:</label>
+          <textarea name="message"cols="30" rows="5" required placeholder="请写下你的留言..."></textarea>
+        </div>
+        <button type="submit"class="submit">提交留言</button>
+      </form>
+      <div class="list">
+        <h3>大家的留言</h3>
+        <div class="item">
+          <div class="header">
+            <span class="name">小明</span>
+            <span class="time">2025-05-20 15:30</span>
+          </div>
+          <div class="acontent">你的主页做的真好看，加油！</div>
+        </div>
+        <div class="item">
+          <div class="header">
+            <span class="name">小红</span>
+            <span class="time">2025-05-19 10:15</span>
+          </div>
+          <div class="acontent">期待看到更多美食分享呀~</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© 2025 版权所有 翻版必究</footer>
+
+</body>
+</html>
